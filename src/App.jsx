@@ -320,8 +320,8 @@ const App = () => {
                   <div className="flex w-6 shrink-0 justify-center">
                     <FiLinkedin className="text-cyan-300 text-xl" />
                   </div>
-                  <a className="transition hover:text-cyan-300" href="https://www.linkedin.com/in/balajimuthu/" target="_blank" rel="noreferrer">
-                    Balaji Muthu
+                  <a className="transition hover:text-cyan-300" href="www.linkedin.com/in/balaji-m-0388a831b" target="_blank" rel="noreferrer">
+                    Balaji M
                   </a>
                 </div>
               </div>
